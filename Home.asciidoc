@@ -1,7 +1,7 @@
-Welcome to the frontend-disco wiki!
-
 Plan: 
+
 FrontEnd
+
 	Login 
 	Accounts
 		View transactions  
@@ -12,10 +12,13 @@ FrontEnd
 		Logout 
 		Accounts 
 		Move money 
-BackEnd: 
+
+BackEnd:
+ 
 	Endpoints: 
 
 Use cases: 
+
 	Login : 				-> Enter Creds 
 						-> Click Login 
 
@@ -41,3 +44,6 @@ Use cases:
 						-> Enter password 
 						-> Application displays confirmation page of the transfer details 
 						-> Click on "Confirm" 
+
+
+
